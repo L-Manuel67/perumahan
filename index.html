@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Griya Hijau Residence – Hunian Nyaman & Terjangkau</title>
+    <meta name="claude:search"
+        content="Landing page bisnis perumahan bernama Griya Hijau Residence. Pengunjung melihat keunggulan, memfilter tipe rumah, melihat galeri dengan lightbox, membaca testimoni dan FAQ, lalu mengirim formulir minat via WhatsApp. Tampilan hijau tua dengan latar putih gading, mirip situs properti atau real estate modern.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <header id="hd">
+        <div class="wrap nav">
+            <a href="#home" class="logo"><img src="foto/logo.png" alt="Logo"> Griya Hijau</a>
+            <nav class="menu" id="menu">
+                <a href="#keunggulan">Keunggulan</a><a href="#tipe">Tipe Rumah</a><a href="#lokasi">Lokasi</a><a
+                    href="#galeri">Galeri</a><a href="#testimoni">Testimoni</a><a href="#kontak" class="btn btn-p"
+                    style="padding:10px 22px">Hubungi Kami</a>
+            </nav>
+            <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="wrap">
+                <div class="rv">
+                    <h1>Wujudkan <em>rumah impian</em> keluarga dengan cicilan ringan</h1>
+                    <p>Hunian asri, aman, dan strategis dengan akses mudah ke pusat kota. Mulai dari Rp 450 jutaan, DP
+                        ringan, bebas biaya KPR.</p>
+                    <div class="cta"><a href="#tipe" class="btn btn-p">Lihat Unit <i
+                                class="fa-solid fa-arrow-right"></i></a><a href="#kontak" class="btn btn-o">Hubungi
+                            Kami</a></div>
+                    <div class="stats">
+                        <div><b>250+</b><span>Unit terjual</span></div>
+                        <div><b>180+</b><span>Keluarga bahagia</span></div>
+                        <div><b>12 th</b><span>Pengalaman</span></div>
+                    </div>
+                </div>
+                <div class="hw rv">
+                    <div class="badge"> <i class="fa-solid fa-house"></i> Serah terima 2027</div>
+                    <div class="slider" id="sl">
+                        <div class="slides" id="slides"></div>
+                        <button class="sbtn pr" aria-label="Sebelumnya">‹</button><button class="sbtn nx"
+                            aria-label="Berikutnya">›</button>
+                        <div class="dots" id="dots"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="alt" id="keunggulan">
+            <div class="wrap">
+                <h2>Kenapa memilih Griya Hijau?</h2>
+                <p class="lead">Hunian yang dirancang untuk kenyamanan dan nilai investasi jangka panjang.</p>
+                <div class="grid g4">
+                    <div class="card feat rv">
+                        <div class="ic"><i class="fa-solid fa-wallet"></i></div>
+                        <h3>Harga Terjangkau</h3>
+                        <p>Mulai Rp 450 juta, DP ringan, cicilan fleksibel hingga 20 tahun.</p>
+                    </div>
+                    <div class="card feat rv">
+                        <div class="ic"><i class="fa-solid fa-location-dot"></i></div>
+                        <h3>Lokasi Strategis</h3>
+                        <p>Dekat pusat kota, sekolah, pasar, dan pusat perbelanjaan.</p>
+                    </div>
+                    <div class="card feat rv">
+                        <div class="ic"><i class="fa-solid fa-train"></i></div>
+                        <h3>Akses Transportasi</h3>
+                        <p>5 menit ke gerbang tol dan 10 menit ke stasiun terdekat.</p>
+                    </div>
+                    <div class="card feat rv">
+                        <div class="ic"><i class="fa-solid fa-tree"></i></div>
+                        <h3>Fasilitas Umum</h3>
+                        <p>Taman, jogging track, masjid, playground, dan keamanan 24 jam.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="tipe">
+            <div class="wrap">
+                <h2>Temukan tipe yang pas untuk Anda</h2>
+                <p class="lead">Semua unit SHM, bangunan kokoh, dan siap huni dengan desain modern.</p>
+                <div class="filters" id="flt"><button class="fb on" data-f="all">Semua</button><button class="fb"
+                        data-f="36">Tipe 36</button><button class="fb" data-f="45">Tipe 45</button><button class="fb"
+                        data-f="60">Tipe 60</button></div>
+                <div class="grid g3" id="units"></div>
+            </div>
+        </section>
+        <section class="alt" id="lokasi">
+            <div class="wrap">
+                <h2>Dikelilingi semua yang Anda butuhkan</h2>
+                <p class="lead">Semua kebutuhan harian keluarga hanya beberapa menit dari rumah.</p>
+                <div class="loc">
+                    <div class="map"><iframe title="Peta lokasi" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=Bandung&output=embed"></iframe></div>
+                    <div class="grid">
+                        <div class="card box">
+                            <h3><i class="fa-solid fa-road"></i> Akses Jalan</h3>
+                            <ul class="list">
+                                <li>Jalan utama (lebar 8 m)<span>Depan gerbang</span></li>
+                                <li>Gerbang tol<span>5 menit</span></li>
+                                <li>Stasiun kereta<span>10 menit</span></li>
+                            </ul>
+                        </div>
+                        <div class="card box">
+                            <h3><i class="fa-solid fa-school"></i> Terdekat</h3>
+                            <ul class="list">
+                                <li>Sekolah (TK–SMA)<span>3 menit</span></li>
+                                <li>Pasar tradisional<span>5 menit</span></li>
+                                <li>Minimarket & rumah sakit<span>7 menit</span></li>
+                            </ul>
+                        </div>
+                        <div class="card box">
+                            <h3><i class="fa-solid fa-leaf"></i> Fasilitas Lingkungan</h3>
+                            <div class="chips"><span>One Gate System</span><span>CCTV 24 Jam</span><span>Taman
+                                    Bermain</span><span>Masjid</span><span>Jogging Track</span><span>Drainase
+                                    Rapi</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="galeri">
+            <div class="wrap">
+                <h2>Lihat langsung suasana perumahan</h2>
+                <p class="lead">Klik foto untuk memperbesar.</p>
+                <div class="gal" id="gal"></div>
+            </div>
+        </section>
+        <section class="alt" id="testimoni">
+            <div class="wrap">
+                <h2>Kata mereka yang sudah tinggal</h2>
+                <p class="lead">Pengalaman nyata dari para penghuni Griya Hijau.</p>
+                <div class="grid g3">
+                    <div class="card tst rv">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div><q>Prosesnya mudah dan transparan. Dalam dua minggu
+                            akad selesai, rumahnya persis seperti yang dijanjikan.</q>
+                        <div class="who">
+                            <div class="av">AR</div>
+                            <div><b>Andi Rahman</b><small>Karyawan swasta, Tipe 45</small></div>
+                        </div>
+                    </div>
+                    <div class="card tst rv">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div><q>Lingkungannya aman dan asri, anak-anak betah main
+                            di taman. Cicilan juga sangat terjangkau.</q>
+                        <div class="who">
+                            <div class="av">SN</div>
+                            <div><b>Siti Nurhaliza</b><small>Guru, Tipe 36</small></div>
+                        </div>
+                    </div>
+                    <div class="card tst rv">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div><q>Lokasi dekat tol, berangkat kerja jadi lebih hemat
+                            waktu. Tim marketing ramah dan responsif.</q>
+                        <div class="who">
+                            <div class="av">BP</div>
+                            <div><b>Budi Pratama</b><small>Wirausaha, Tipe 60</small></div>
+                        </div>
+                    </div>
+                </div>
+                <h2 style="text-align:center;margin-top:70px">Pertanyaan yang sering diajukan</h2>
+                <p class="lead" style="margin:0 auto 30px;text-align:center">Masih ragu? Cek jawabannya di sini.</p>
+                <div class="faq" id="faq">
+                    <div class="q"><button>Apakah tersedia KPR bersubsidi?</button>
+                        <div class="a">Tersedia KPR syariah dan konvensional dari beberapa bank rekanan. Tim kami
+                            membantu pengajuan dari awal sampai akad.</div>
+                    </div>
+                    <div class="q"><button>Berapa DP minimal?</button>
+                        <div class="a">DP mulai dari 5% dan bisa dicicil. Promo tertentu tersedia setiap bulan.</div>
+                    </div>
+                    <div class="q"><button>Apakah status tanah sudah SHM?</button>
+                        <div class="a">Ya, seluruh unit berstatus SHM dan IMB lengkap, serta dapat dicek langsung di
+                            kantor pemasaran.</div>
+                    </div>
+                    <div class="q"><button>Bisakah survei lokasi langsung?</button>
+                        <div class="a">Tentu. Jadwalkan kunjungan melalui WhatsApp atau formulir di bawah, kami siap
+                            mendampingi.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="kontak">
+            <div class="wrap">
+                <div class="contact">
+                    <div class="rv"><span class="tag" style="background:rgba(255,255,255,.14);color:#fff">Kontak</span>
+                        <h2>Tertarik? Yuk, konsultasi gratis</h2>
+                        <p class="lead">Tinggalkan data Anda dan tim kami akan menghubungi lewat WhatsApp.</p>
+                        <div class="ci"><span class="i"><i class="fa-brands fa-whatsapp"></i></span>
+                            <div><b>WhatsApp</b>0812-3456-7890</div>
+                        </div>
+                        <div class="ci"><span class="i"><i class="fa-solid fa-building"></i></span>
+                            <div><b>Kantor Pemasaran</b>Jl. Raya Griya Hijau No. 1, Senin–Sabtu 09.00–17.00</div>
+                        </div>
+                        <a class="btn btn-gold" id="konsul" href="#" target="_blank" rel="noopener"><i
+                                class="fa-brands fa-whatsapp"></i> Konsultasi via WhatsApp</a>
+                    </div>
+                    <form id="fm" novalidate class="rv">
+                        <div><label for="n">Nama lengkap</label><input id="n" placeholder="Nama Anda"><span
+                                class="err"></span></div>
+                        <div><label for="p">Nomor WhatsApp</label><input id="p" inputmode="tel"
+                                placeholder="08xxxxxxxxxx"><span class="err"></span></div>
+                        <div><label for="t">Tipe diminati</label><select id="t">
+                                <option>Tipe 36</option>
+                                <option>Tipe 45</option>
+                                <option>Tipe 60</option>
+                            </select></div>
+                        <div><label for="m">Pesan (opsional)</label><textarea id="m" rows="3"
+                                placeholder="Saya ingin jadwal survei..."></textarea></div>
+                        <button class="btn btn-p" type="submit">Kirim Minat</button>
+                        <div id="ok">Terima kasih! WhatsApp akan terbuka untuk mengirim pesan Anda.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">© 2026 Griya Hijau Residence. Semua hak dilindungi. Gambar bersifat ilustrasi.</div>
+    </footer>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><i
+            class="fa-brands fa-whatsapp" style="font-size:32px;color:#fff"></i></a>
+    <div class="lb" id="lb"><button class="x" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button><button
+            class="l" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="in">
+            <div id="lbv"></div>
+            <p id="lbc"></p>
+        </div><button class="r" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>
